@@ -1,0 +1,22 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & temp
+*.log
+.cache/
+tmp/
+temp/
+
+# Optional (나중에 사용할 경우)
+# node_modules/
+# .env
+# dist/
